@@ -1,4 +1,4 @@
-[Home](./home.md)
+[Home](./index.md)
 [MEGA CAT](./megacat.md)
 [Rotund Cat Maybe](./rotundcatmaybe.md)
 
