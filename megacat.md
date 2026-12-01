@@ -15,7 +15,7 @@
   }
 
   .blow-up-image {
-    animation: growOnLoad 0.8s ease-out forwards;
+    animation: growOnLoad 3s ease-out 1.5s both;
     display: block;
     max-width: 100%;
   }
