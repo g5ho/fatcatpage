@@ -5,11 +5,11 @@
 <style>
   @keyframes growOnLoad {
     0% {
-      transform: scale(0.2); /* Starts small */
+      transform: scale(0.1); /* Starts small */
       opacity: 0;
     }
     100% {
-      transform: scale(10);   /* Grows to full size */
+      transform: scale(8);   /* Grows to full size */
       opacity: 1;
     }
   }
