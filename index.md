@@ -1,8 +1,6 @@
-<nav>
-  [Home](./home.md)
-  [MEGA CAT](./megacat.md)
-  [Rotund Cat Maybe](.rotundcatmaybe.md)
-</nav>
+[Home](./home.md)
+[MEGA CAT](./megacat.md)
+[Rotund Cat Maybe](.rotundcatmaybe.md)
 
 <b>FAT</b> cats rule the <I>world</I>.
 
