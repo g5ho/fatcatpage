@@ -21,4 +21,4 @@
   }
 </style>
 
-<img src="your-image-url.jpg" alt="Description" class="blow-up-image" />
+<img src="purrugly.png" alt="Huge ahh Pokemon cat, Purrugly" class="blow-up-image" />
