@@ -1,3 +1,9 @@
+<nav>
+  <a href="index.md">Home</a>
+  <a href="megacat.md">MEGA CAT</a>
+  <a href="rotundcatmaybe.md">Rotund Cat...</a>
+</nav>
+
 <b>FAT</b> cats rule the <I>world</I>.
 
 ![nyanko, a fat cat](nyanko1.png.jpeg)
