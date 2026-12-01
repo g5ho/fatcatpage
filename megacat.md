@@ -8,8 +8,12 @@
       transform: scale(0.1); /* Starts small */
       opacity: 0;
     }
-    100% {
+    85%, 99%{
       transform: scale(8);   /* Grows to full size */
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1);   /* Grows to full size */
       opacity: 1;
     }
   }
