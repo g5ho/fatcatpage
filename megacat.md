@@ -9,7 +9,7 @@
       opacity: 0;
     }
     100% {
-      transform: scale(1);   /* Grows to full size */
+      transform: scale(10);   /* Grows to full size */
       opacity: 1;
     }
   }
