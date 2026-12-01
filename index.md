@@ -1,7 +1,7 @@
 <nav>
   <a href="index.md">Home</a>
-  <a href="megacat.md">MEGA CAT</a>
-  <a href="rotundcatmaybe.md">Rotund Cat...</a>
+  <a href="megacat.html">MEGA CAT</a>
+  <a href="rotundcatmaybe.html">Rotund Cat...</a>
 </nav>
 
 <b>FAT</b> cats rule the <I>world</I>.
